@@ -11,7 +11,7 @@
     "tsc-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@hookform/resolvers": "^7.0.9",
+    "@hookform/resolvers": "^7.0.10",
     "@northware/auth": "workspace:*",
     "@northware/database": "workspace:*",
     "@northware/ui": "workspace:*",
