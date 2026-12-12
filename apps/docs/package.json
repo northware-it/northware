@@ -7,7 +7,6 @@
     "check": "ultracite check",
     "dev": "bun next dev --port 40180",
     "fix": "ultracite fix",
-    "postinstall": "fumadocs-mdx",
     "start": "bun next start",
     "tsc-check": "tsc --noEmit"
   },
