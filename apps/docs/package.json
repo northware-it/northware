@@ -7,14 +7,13 @@
     "check": "ultracite check",
     "dev": "bun next dev --port 40180",
     "fix": "ultracite fix",
-    "postinstall": "fumadocs-mdx",
     "start": "bun next start",
     "tsc-check": "tsc --noEmit"
   },
   "dependencies": {
     "@northware/ui": "workspace:",
     "fumadocs-core": "16.20.4",
-    "fumadocs-mdx": "15.6.6",
+    "fumadocs-mdx": "16.1.2",
     "fumadocs-ui": "16.20.4",
     "next": "16.5.1",
     "react": "^19.3.1",
