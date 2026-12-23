@@ -27,13 +27,13 @@ export default function Layout({ children }: { readonly children: ReactNode }) {
             nav={{ ...baseOptions.nav, mode: "top" }}
             sidebar={{
               collapsible: false,
-              tabs: [
-                { title: "Home", url: "/" },
-                { title: "Apps", url: "/apps" },
-                { title: "Packages", url: "/packages" },
-              ],
             }}
             tabMode="navbar"
+            tabs={[
+              { title: "Home", url: "/" },
+              { title: "Apps", url: "/apps" },
+              { title: "Packages", url: "/packages" },
+            ]}
           >
             {children}
           </DocsLayout>
