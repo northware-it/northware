@@ -11,18 +11,18 @@
     "tsc-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@hookform/resolvers": "^7.0.22",
+    "@hookform/resolvers": "^7.0.25",
     "@northware/auth": "workspace:*",
     "@northware/database": "workspace:*",
     "@northware/ui": "workspace:*",
-    "@tanstack/react-table": "^9.3.1",
+    "@tanstack/react-table": "^9.3.5",
     "cn": "^0.5.2",
     "date-fns": "^4.4.0",
     "drizzle-orm": "^0.45.4",
     "next": "16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-hook-form": "^7.93.0",
+    "react-hook-form": "^7.94.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
