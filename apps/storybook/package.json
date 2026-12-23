@@ -1,6 +1,6 @@
 {
   "name": "storybook",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "scripts": {
     "build": "storybook build",
@@ -27,7 +27,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "storybook": "11.0.7",
+    "storybook": "0.1.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   }
