@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "@northware/ui": "workspace:*",
-    "@storybook/addon-docs": "^11.0.7",
-    "@tanstack/react-table": "^9.3.5",
+    "@storybook/addon-docs": "^11.1.0",
+    "@tanstack/react-table": "^9.3.8",
     "next": "16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -21,13 +21,13 @@
   },
   "devDependencies": {
     "@northware/service-config": "workspace:*",
-    "@storybook/addon-themes": "11.0.7",
-    "@storybook/nextjs": "11.0.7",
+    "@storybook/addon-themes": "11.1.0",
+    "@storybook/nextjs": "11.1.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "storybook": "11.0.7",
+    "storybook": "11.1.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   }
